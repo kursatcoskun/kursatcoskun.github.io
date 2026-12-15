@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Elsewhere – Live Any Life: support and privacy policy.">
+<title>Elsewhere Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: one narrow editorial column, the app's "Gazete" look — paper, white cards, one deep-green accent. */
+:root {
+  --paper: #F5F1EA; --card: #FFFFFF; --ink: #1C1B18; --muted: #5E5A52; --hairline: #D9D2C5; --accent: #1E5B47;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --paper: #14130F; --card: #1E1C18; --ink: #F2EDE3; --muted: #A39D90; --hairline: #3A362F; --accent: #6FB59A; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --paper: #14130F; --card: #1E1C18; --ink: #F2EDE3; --muted: #A39D90; --hairline: #3A362F; --accent: #6FB59A; color-scheme: dark; }
+
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 40px 64px; display: flex; flex-direction: column; gap: 28px; }
+
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.wordmark { font-size: 12px; font-weight: 600; letter-spacing: 3px; color: var(--muted); }
+.lang { display: flex; border: 1px solid var(--hairline); border-radius: 999px; padding: 3px; gap: 2px; }
+.lang button { font: 600 13px var(--sans); color: var(--muted); background: transparent; border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer; min-height: 32px; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.lang button:focus-visible, nav a:focus-visible, .copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(36px, 8vw, 52px); line-height: 1.05; margin: 0; text-wrap: balance; }
+.lede { font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--muted); margin: 10px 0 0; text-wrap: pretty; }
+
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav a { font: 600 13px var(--sans); color: var(--ink); text-decoration: none; border: 1px solid var(--hairline); border-radius: 999px; padding: 7px 14px; }
+nav a:hover { border-color: var(--accent); color: var(--accent); }
+
+section { background: var(--card); border-radius: 20px; padding: 24px 22px; display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 16px; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 2px; color: var(--accent); text-transform: uppercase; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 28px; line-height: 1.15; margin: 0; text-wrap: balance; }
+h3 { font-family: var(--serif); font-weight: 600; font-size: 19px; margin: 6px 0 0; }
+p, li { margin: 0; max-width: 65ch; }
+ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.meta { font-size: 13px; color: var(--muted); }
+hr { border: 0; border-top: 1px solid var(--hairline); margin: 4px 0; width: 100%; }
+
+.contact { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border: 1px dashed var(--hairline); border-radius: 14px; padding: 12px 14px; }
+.contact code { font: 500 16px var(--sans); user-select: all; word-break: break-all; }
+.copy { font: 600 13px var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--hairline); border-radius: 999px; padding: 6px 12px; cursor: pointer; min-height: 32px; }
+
+footer { font-size: 13px; color: var(--muted); display: flex; flex-direction: column; gap: 4px; }
+.l { display: none; }
+:root[data-lang="tr"] .l[lang="tr"], :root[data-lang="en"] .l[lang="en"], :root:not([data-lang]) .l[lang="en"] { display: revert; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="wordmark">ELSEWHERE</div>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <button type="button" id="btn-tr" data-set="tr" aria-pressed="false">Türkçe</button>
+      <button type="button" id="btn-en" data-set="en" aria-pressed="true">English</button>
+    </div>
+  </header>
+
+  <div>
+    <h1 class="l" lang="en">Elsewhere – Live Any Life</h1>
+    <h1 class="l" lang="tr">Elsewhere – Live Any Life</h1>
+    <p class="lede l" lang="en">Be born as one of the babies born today, by real statistics, and live their life year by year.</p>
+    <p class="lede l" lang="tr">Bugün doğan bebeklerden biri olarak, gerçek istatistiklere göre doğ ve o hayatı yıl yıl yaşa.</p>
+  </div>
+
+  <nav aria-label="Sections">
+    <a href="#support"><span class="l" lang="en">Support</span><span class="l" lang="tr">Destek</span></a>
+    <a href="#privacy"><span class="l" lang="en">Privacy policy</span><span class="l" lang="tr">Gizlilik politikası</span></a>
+  </nav>
+
+  <section id="support" aria-labelledby="support-h">
+    <p class="eyebrow l" lang="en">Support</p>
+    <p class="eyebrow l" lang="tr">Destek</p>
+    <h2 id="support-h"><span class="l" lang="en">Need help?</span><span class="l" lang="tr">Yardım mı lazım?</span></h2>
+    <p class="l" lang="en">Write to us for questions, bugs or a wrong fact in a life. Tell us your iPhone model, iOS version and the app version (Settings → bottom of the page), and if you can, a screenshot.</p>
+    <p class="l" lang="tr">Soruların, hatalar ya da bir hayatta gördüğün yanlış bir bilgi için bize yaz. iPhone modelini, iOS sürümünü ve uygulama sürümünü (Ayarlar → sayfanın en altı) belirt, mümkünse bir ekran görüntüsü ekle.</p>
+    <div class="contact">
+      <code id="email">kursatcoskun@outlook.com</code>
+      <button type="button" class="copy" id="copy"><span class="l" lang="en">Copy</span><span class="l" lang="tr">Kopyala</span></button>
+    </div>
+    <p class="meta l" lang="en">We usually answer within a few days.</p>
+    <p class="meta l" lang="tr">Genellikle birkaç gün içinde yanıt veriyoruz.</p>
+
+    <hr>
+    <h3 class="l" lang="en">How does Today's birth work?</h3>
+    <h3 class="l" lang="tr">Günün doğumu nasıl çalışır?</h3>
+    <p class="l" lang="en">Every day, everyone is born as the same baby. The day changes at midnight UTC (03:00 in Turkey). Your first life of the day counts; after it ends you can replay the same birth as practice.</p>
+    <p class="l" lang="tr">Her gün herkes aynı bebek olarak doğar. Gün, UTC gece yarısında (Türkiye saatiyle 03:00) değişir. Günün ilk hayatı sayılır; bittikten sonra aynı doğumu pratik olarak tekrar yaşayabilirsin.</p>
+
+    <h3 class="l" lang="en">I closed the app in the middle of a life.</h3>
+    <h3 class="l" lang="tr">Bir hayatın ortasında uygulamayı kapattım.</h3>
+    <p class="l" lang="en">Your life is saved as you play. Open the app and tap "Continue your life".</p>
+    <p class="l" lang="tr">Hayatın oynadıkça kaydedilir. Uygulamayı aç ve "Hayatına devam et"e dokun.</p>
+
+    <h3 class="l" lang="en">How do I start over?</h3>
+    <h3 class="l" lang="tr">Baştan nasıl başlarım?</h3>
+    <p class="l" lang="en">Settings → "Erase all lives" deletes your Atlas, your lives and today's birth. This can't be undone.</p>
+    <p class="l" lang="tr">Ayarlar → "Tüm hayatları sil" Atlas'ını, hayatlarını ve günün doğumunu siler. Bu geri alınamaz.</p>
+
+    <h3 class="l" lang="en">How do I remove ads or restore my purchase?</h3>
+    <h3 class="l" lang="tr">Reklamları nasıl kaldırırım, satın alımı nasıl geri yüklerim?</h3>
+    <p class="l" lang="en">Settings → "Remove ads" is a one-time purchase. On a new iPhone, or after reinstalling, tap Settings → "Restore purchases" with the same Apple Account.</p>
+    <p class="l" lang="tr">Ayarlar → "Reklamları kaldır" tek seferlik bir satın almadır. Yeni bir iPhone'da ya da yeniden yükledikten sonra, aynı Apple Hesabı ile Ayarlar → "Satın alımı geri yükle"ye dokun.</p>
+
+    <h3 class="l" lang="en">Are the numbers real?</h3>
+    <h3 class="l" lang="tr">Sayılar gerçek mi?</h3>
+    <p class="l" lang="en">The numbers are real; the stories are fiction. Births, life expectancy, schooling and income come from the World Bank and other open sources, listed in the app under Settings → Data sources. Characters live forward using today's statistics.</p>
+    <p class="l" lang="tr">Sayılar gerçek, hikâyeler kurgu. Doğumlar, ortalama ömür, okullaşma ve gelir Dünya Bankası ve diğer açık kaynaklardan gelir; uygulamada Ayarlar → Veri kaynakları altında listelenir. Karakterler bugünün istatistikleriyle ileriye doğru yaşar.</p>
+  </section>
+
+  <section id="privacy" aria-labelledby="privacy-h">
+    <p class="eyebrow l" lang="en">Privacy policy</p>
+    <p class="eyebrow l" lang="tr">Gizlilik politikası</p>
+    <h2 id="privacy-h"><span class="l" lang="en">Ads, without tracking.</span><span class="l" lang="tr">Reklam var, takip yok.</span></h2>
+    <p class="meta l" lang="en">Effective 1 December 2026 · applies to Elsewhere for iPhone</p>
+    <p class="meta l" lang="tr">Yürürlük: 1 Aralık 2026 · iPhone için Elsewhere uygulamasını kapsar</p>
+
+    <ul class="l" lang="en">
+      <li>Elsewhere has no accounts. We, the developer, receive no data about you.</li>
+      <li>Elsewhere is free and shows full-screen ads between lives and once during a life. Ads come from Google AdMob. To show and count ads, Google's SDK may collect a device identifier, coarse location (from your IP address), which ads you saw and how you interacted with them, app performance data and crash logs. Google uses this for advertising and analytics under its own privacy policy (policies.google.com/privacy).</li>
+      <li>Ads are never personalized: every ad request asks Google for non-personalized ads, and the app never asks to track you across other companies' apps and websites.</li>
+      <li>In the European Economic Area, the UK and Switzerland, Google's consent form appears before any ad loads. You can change your choice any time in Settings → "Privacy choices".</li>
+      <li>A one-time purchase, "Remove ads", turns ads off for good. Apple handles the payment; we never see your payment details. "Restore purchases" in Settings brings it back on a new device.</li>
+      <li>The game itself works offline. Your lives, your Atlas and your settings are stored only on your iPhone; if your iPhone backs up to iCloud, they are part of that backup, under Apple's terms.</li>
+      <li>When you share a life card or a result, iOS's share sheet sends it only where you choose.</li>
+      <li>You can delete your lives at any time with Settings → "Erase all lives", or by deleting the app.</li>
+      <li>Elsewhere is rated 13+ and is not directed at children.</li>
+    </ul>
+    <ul class="l" lang="tr">
+      <li>Elsewhere'de hesap yoktur. Biz, yani geliştirici, senin hakkında hiçbir veri almayız.</li>
+      <li>Elsewhere ücretsizdir; hayatlar arasında ve hayat içinde bir kez tam ekran reklam gösterir. Reklamlar Google AdMob'dan gelir. Reklamı göstermek ve saymak için Google'ın kütüphanesi bir cihaz tanımlayıcısı, yaklaşık konum (IP adresinden), hangi reklamları gördüğün ve onlarla nasıl etkileşime girdiğin, uygulama performans verileri ve çökme kayıtları toplayabilir. Google bunları kendi gizlilik politikası (policies.google.com/privacy) kapsamında reklam ve analiz için kullanır.</li>
+      <li>Reklamlar asla kişiye özel değildir: her reklam isteğinde Google'dan kişiselleştirilmemiş reklam istenir ve uygulama seni başka şirketlerin uygulama ve sitelerinde takip etmek için izin istemez.</li>
+      <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de herhangi bir reklam yüklenmeden önce Google'ın izin formu çıkar. Seçimini istediğin zaman Ayarlar → "Gizlilik tercihleri"nden değiştirebilirsin.</li>
+      <li>Tek seferlik "Reklamları kaldır" satın alması reklamları kalıcı olarak kapatır. Ödemeyi Apple yapar; ödeme bilgilerini hiç görmeyiz. Yeni bir cihazda Ayarlar'daki "Satın alımı geri yükle" ile geri gelir.</li>
+      <li>Oyunun kendisi internetsiz çalışır. Hayatların, Atlas'ın ve ayarların yalnızca iPhone'unda saklanır; iPhone'un iCloud'a yedekleniyorsa bunlar da Apple'ın koşullarıyla o yedeğe dahil olur.</li>
+      <li>Bir hayat kartını ya da sonucu paylaştığında, iOS'un paylaşım menüsü onu yalnızca senin seçtiğin yere gönderir.</li>
+      <li>Hayatlarını istediğin zaman Ayarlar → "Tüm hayatları sil" ile ya da uygulamayı silerek silebilirsin.</li>
+      <li>Elsewhere 13+ yaş sınırına sahiptir ve çocuklara yönelik değildir.</li>
+    </ul>
+    <p class="l" lang="en">If this policy changes, we will update this page and its date. Questions: the address in Support above.</p>
+    <p class="l" lang="tr">Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Sorular için yukarıdaki Destek bölümündeki adres.</p>
+  </section>
+
+  <footer>
+    <span class="l" lang="en">Maps: Natural Earth. Fonts: Fraunces and Inter, SIL Open Font License.</span>
+    <span class="l" lang="tr">Haritalar: Natural Earth. Yazı tipleri: Fraunces ve Inter, SIL Open Font License.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  function set(lang) {
+    root.dataset.lang = lang;
+    document.documentElement.lang = lang;
+    document.getElementById('btn-tr').setAttribute('aria-pressed', String(lang === 'tr'));
+    document.getElementById('btn-en').setAttribute('aria-pressed', String(lang === 'en'));
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  var nav = (navigator.language || 'en').toLowerCase();
+  set(saved === 'tr' || saved === 'en' ? saved : (nav.indexOf('tr') === 0 ? 'tr' : 'en'));
+  document.querySelectorAll('[data-set]').forEach(function (b) {
+    b.addEventListener('click', function () { set(b.dataset.set); });
+  });
+
+  var copy = document.getElementById('copy');
+  copy.addEventListener('click', function () {
+    var text = document.getElementById('email').textContent;
+    var label = copy.querySelector('.l[lang="' + root.dataset.lang + '"]');
+    var done = function () { var old = label.textContent; label.textContent = root.dataset.lang === 'tr' ? 'Kopyalandı' : 'Copied'; setTimeout(function () { label.textContent = old; }, 1500); };
+    var select = function () { var r = document.createRange(); r.selectNodeContents(document.getElementById('email')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    try {
+      navigator.clipboard.writeText(text).then(done, select);
+    } catch (e) { select(); }
+  });
+})();
+</script>
+</body>
+</html>
