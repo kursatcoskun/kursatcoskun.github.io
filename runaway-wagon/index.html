@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Support and privacy policy for Runaway Wagon, a game for iPhone and iPad.">
+<meta name="color-scheme" content="light dark">
+<title>Runaway Wagon: Support and Privacy Policy</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='%23FFD34D' stroke='%234A2811' stroke-width='4'/%3E%3Cpath d='M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17' stroke='%23B0440A' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%234A2811'/%3E%3C/svg%3E">
+<script>
+// The visitor's language before the first paint. Nothing is stored.
+(function (r) {
+  var l = (navigator.language || 'en').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en';
+  r.lang = l;
+  r.dataset.lang = l;
+})(document.documentElement);
+</script>
+<style>
+/* The game's own look: sand, cream cards, brown ink, one orange. System fonts only: the page loads nothing from anywhere else. */
+:root {
+  --sand: #F6E3C5; --card: #FFF7E7; --row: #FCE9CF; --ink: #4A2811; --muted: #7A5231; --line: #E8CFA8; --accent: #B0440A;
+  --rail: #8A7668; --sleeper: #9A5B2F;
+  --round: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", -apple-system, "Segoe UI", system-ui, sans-serif;
+  --sans: -apple-system, "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sand: #24110D; --card: #351B14; --row: #45251B; --ink: #FFF1DC; --muted: #D8B596; --line: #57332A; --accent: #FFA057;
+    --rail: #A08C7E; --sleeper: #7D4726;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sand); color: var(--ink); font: 16px/1.6 var(--sans); overflow-wrap: break-word;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 28px 56px; }
+.wrap, main { display: flex; flex-direction: column; gap: 26px; }
+
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+nav { display: flex; gap: 8px; flex-wrap: wrap; }
+nav a, .lang button, .copy { font: 700 14px/1 var(--round); min-height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer; }
+nav a { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; background: var(--card); }
+nav a:hover { color: var(--accent); }
+.lang { display: flex; background: var(--card); border-radius: 999px; padding: 4px; }
+.lang button { min-height: 32px; border: 0; background: transparent; color: var(--muted); }
+.lang button[aria-pressed="true"] { background: var(--accent); color: var(--card); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+h1, h2, h3 { font-family: var(--round); margin: 0; text-wrap: balance; }
+h1 { font-weight: 800; font-size: clamp(38px, 10vw, 58px); line-height: 1.05; letter-spacing: -.01em; }
+.lede { font-size: 18px; color: var(--muted); margin: 8px 0 0; text-wrap: pretty; }
+/* A stretch of the game's track: whole sleepers at any width. */
+.track { height: 15px; margin-top: 20px; border-top: 4px solid var(--rail); border-radius: 2px;
+  background: linear-gradient(90deg, transparent 23%, var(--sleeper) 23% 77%, transparent 77%) 0 0 / 38px 100% round; }
+
+section { background: var(--card); border-radius: 24px; padding: 26px 22px; scroll-margin-top: 16px; }
+section > .l { display: flex; flex-direction: column; gap: 12px; }
+h2 { font-weight: 800; font-size: 27px; line-height: 1.18; }
+h3 { font-weight: 700; font-size: 18px; line-height: 1.3; margin-top: 12px; }
+p, ul { margin: 0; }
+p, li { max-width: 66ch; }
+ul { padding-left: 20px; display: flex; flex-direction: column; gap: 9px; }
+li::marker { color: var(--accent); }
+section a { color: var(--accent); text-underline-offset: 2px; }
+.eyebrow { font: 700 14px/1.2 var(--round); color: var(--accent); }
+.meta { font-size: 14px; color: var(--muted); }
+.contact { display: flex; align-items: center; justify-content: space-between; gap: 0 10px; flex-wrap: wrap; background: var(--row); border-radius: 16px; padding: 6px 16px; }
+.contact a { font-size: 15px; font-weight: 600; word-break: break-all; }
+.copy { border: 0; padding: 0; background: transparent; color: var(--ink); }
+.copy:hover { color: var(--accent); }
+footer { font-size: 14px; color: var(--muted); }
+
+:root[data-lang="en"] .l[lang="tr"], :root[data-lang="tr"] .l[lang="en"] { display: none; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+<!-- Without scripts both languages show. -->
+<noscript><style>.l { display: revert !important; } section > .l { display: flex !important; } section > .l + .l { margin-top: 40px; } .lang, .copy { display: none !important; }</style></noscript>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="bar">
+      <nav aria-label="Sections / Bölümler">
+        <a href="#support"><span class="l" lang="en">Support</span><span class="l" lang="tr">Destek</span></a>
+        <a href="#privacy"><span class="l" lang="en">Privacy policy</span><span class="l" lang="tr">Gizlilik politikası</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language / Dil">
+        <button type="button" lang="en" data-set="en" aria-label="English">EN</button>
+        <button type="button" lang="tr" data-set="tr" aria-label="Türkçe">TR</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div>
+      <h1>Runaway Wagon</h1>
+      <p class="lede l" lang="en">Pull back the sling, launch your wagon and steer it past the rocks.</p>
+      <p class="lede l" lang="tr">Sapanı ger, vagonu fırlat, kayaların arasından geçir.</p>
+      <div class="track" aria-hidden="true"></div>
+    </div>
+
+    <section id="support">
+      <div class="l" lang="en">
+        <p class="eyebrow">Support</p>
+        <h2>Need help?</h2>
+        <p>Write to us with a question or a problem. Tell us your device model and iOS version, and add a screenshot if you can.</p>
+        <div class="contact"><a href="mailto:kursatcoskun@outlook.com">kursatcoskun@outlook.com</a><button type="button" class="copy" data-done="Copied">Copy</button></div>
+
+        <h3>When do I see ads?</h3>
+        <p>Only when you choose to. After your first two runs you can watch an ad to double the coins from a run, to get a rocket boost for your next run, or to continue after a crash. No ad starts on its own.</p>
+        <h3>Why don't I see an ad button?</h3>
+        <p>The buttons appear only when an ad is ready, and that needs an internet connection. The rocket boost comes back three runs after you use it, and it is not offered while your rocket is at the zone's top level. You can continue only once per run.</p>
+        <h3>I watched an ad but got no reward.</h3>
+        <p>The reward comes when Google confirms that you watched the ad. If you close it early, there is no reward.</p>
+        <h3>Can I move my progress to a new device?</h3>
+        <p>The game has no accounts and no cloud save. Your progress moves only if you restore a device backup, or transfer your data when you set up the new device.</p>
+      </div>
+      <div class="l" lang="tr">
+        <p class="eyebrow">Destek</p>
+        <h2>Yardım mı lazım?</h2>
+        <p>Bir soru ya da sorun için bize yaz. Cihazının modelini ve iOS sürümünü belirt, mümkünse bir ekran görüntüsü ekle.</p>
+        <div class="contact"><a href="mailto:kursatcoskun@outlook.com">kursatcoskun@outlook.com</a><button type="button" class="copy" data-done="Kopyalandı">Kopyala</button></div>
+
+        <h3>Reklam ne zaman çıkar?</h3>
+        <p>Yalnızca sen istersen. İlk iki atıştan sonra reklam izleyerek bir atışta kazandığın coin'leri ikiye katlayabilir, sonraki atışın için roket takviyesi alabilir ya da kazadan sonra devam edebilirsin. Hiçbir reklam kendiliğinden başlamaz.</p>
+        <h3>Reklam düğmesini neden göremiyorum?</h3>
+        <p>Düğmeler yalnızca bir reklam hazırsa çıkar, bunun için de internet gerekir. Roket takviyesi, kullandıktan üç atış sonra geri gelir; roketin o bölgenin en yüksek seviyesindeyse çıkmaz. Kazadan sonra her atışta yalnızca bir kez devam edebilirsin.</p>
+        <h3>Reklam izledim ama ödül gelmedi.</h3>
+        <p>Ödül, Google reklamı izlediğini onaylayınca gelir. Erken kapatırsan ödül yoktur.</p>
+        <h3>İlerlememi yeni cihaza taşıyabilir miyim?</h3>
+        <p>Oyunda hesap ve bulut kaydı yok. İlerlemen ancak cihaz yedeğini geri yüklersen ya da yeni cihazı kurarken verilerini aktarırsan taşınır.</p>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="l" lang="en">
+        <p class="eyebrow">Privacy policy</p>
+        <h2>Ads only if you choose, tracking only if you allow it.</h2>
+        <p class="meta">Effective 23 December 2026 · applies to Runaway Wagon for iPhone and iPad</p>
+
+        <h3>What we collect</h3>
+        <ul>
+          <li>Runaway Wagon has no accounts, no analytics tool and no server of ours. We, the developer, receive no personal data from the game.</li>
+          <li>Your coins, upgrades, records and settings are saved only on your device. If your device is backed up, they are part of that backup.</li>
+          <li>If you e-mail us, we use your address and your message only to answer you.</li>
+        </ul>
+
+        <h3>What Google collects for ads</h3>
+        <p>Ads come from Google AdMob. Google's software in the game collects:</p>
+        <ul>
+          <li>a device identifier (your advertising identifier only if you allow tracking)</li>
+          <li>your approximate location, from your IP address</li>
+          <li>the ads you see, and how you interact with them and with the game</li>
+          <li>crash, performance and other diagnostic data</li>
+        </ul>
+        <p>After your second run the game keeps an ad ready in the background, so Google receives this data even if you never watch one.</p>
+        <p>Google uses it under its own rules: to choose, personalize, show and measure ads, for analytics, to prevent fraud, and to maintain, improve and develop its services. Read more: <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites or apps that use our services</a>.</p>
+        <p>Google's advertising partners may also receive some of this data, such as your IP address, a device identifier and performance data, when an ad is loaded or shown. Google and its partners may use cookies, web beacons and similar technologies to collect it. They must protect it at least as well as this policy and Apple's rules require.</p>
+
+        <h3>Your choices</h3>
+        <ul>
+          <li><strong>Tracking.</strong> Before the first ad is loaded, iOS asks once whether the game may track you across other companies' apps and websites. If tracking requests are off on your device, iOS does not ask and counts that as a no. If you tap “Ask App Not to Track”, your device's advertising identifier is not shared, and the game works the same. Google and its partners may still choose ads using an identifier limited to our own apps, what you do in them and your approximate location. You can change your answer in iOS Settings → Privacy &amp; Security → Tracking.</li>
+          <li><strong>Europe.</strong> In the European Economic Area, the UK and Switzerland, Google's consent window comes first. No ad is loaded until you answer, and the window shows which companies may use your data. If you don't consent, the tracking question does not appear and ads are not personalized, but Google still uses some data, such as your IP address, to deliver ads and prevent fraud. Your answer applies only while you are in these countries. To change it, open Settings in the game and tap “Privacy Choices”.</li>
+          <li><strong>Deleting.</strong> Deleting the game deletes everything it saved on your device, and Google can no longer collect data through it. If you have written to us, ask and we will delete your e-mails too. Google keeps the data it already has for periods it sets itself: <a href="https://policies.google.com/technologies/retention?hl=en">How Google retains data we collect</a>.</li>
+        </ul>
+
+        <h3>Children</h3>
+        <p>Runaway Wagon is made for a general audience and is not directed at children. We ask Google not to show ads rated for mature audiences.</p>
+
+        <p>If this policy changes, we will update this page and its date. For questions about privacy, write to the address under Support.</p>
+      </div>
+      <div class="l" lang="tr">
+        <p class="eyebrow">Gizlilik politikası</p>
+        <h2>Reklam sen istersen, takip sen izin verirsen.</h2>
+        <p class="meta">Yürürlük: 23 Aralık 2026 · iPhone ve iPad için Runaway Wagon oyununu kapsar</p>
+
+        <h3>Biz ne topluyoruz?</h3>
+        <ul>
+          <li>Runaway Wagon'da hesap ve analiz aracı yok, kendi sunucumuz da yok. Biz, yani geliştirici, oyundan kişisel veri almayız.</li>
+          <li>Coin'lerin, yükseltmelerin, rekorların ve ayarların yalnızca cihazında saklanır. Cihazın yedekleniyorsa bunlar da o yedeğe girer.</li>
+          <li>Bize e-posta yazarsan adresini ve mesajını yalnızca sana cevap vermek için kullanırız.</li>
+        </ul>
+
+        <h3>Google reklam için ne topluyor?</h3>
+        <p>Reklamlar Google AdMob'dan gelir. Google'ın oyundaki yazılımı şunları toplar:</p>
+        <ul>
+          <li>bir cihaz tanımlayıcısı (reklam tanımlayıcını yalnızca takibe izin verirsen)</li>
+          <li>IP adresinden bulunan yaklaşık konumun</li>
+          <li>gördüğün reklamlar, reklamlarla ve oyunla etkileşimin</li>
+          <li>çökme, performans ve diğer tanılama verileri</li>
+        </ul>
+        <p>İkinci atışından sonra oyun arka planda bir reklamı hazır tutar. Bu yüzden hiç reklam izlemesen de Google bu verileri alır.</p>
+        <p>Google bunları kendi kurallarına göre kullanır: reklam seçmek, kişiselleştirmek, göstermek ve ölçmek, analiz yapmak, sahtekârlığı önlemek, hizmetlerini sürdürmek, iyileştirmek ve yenilerini geliştirmek için. Ayrıntılar: <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>, <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerimizi kullanan sitelerdeki veya uygulamalardaki bilgileri nasıl kullanır?</a></p>
+        <p>Bir reklam yüklenirken ya da gösterilirken Google'ın reklam ortakları da bu verilerin bir kısmını alabilir, örneğin IP adresini, bir cihaz tanımlayıcısını ve performans verilerini. Google ve ortakları bunları toplarken çerez, web işaretçisi ve benzeri teknolojiler kullanabilir. Bu verileri en az bu politikanın ve Apple'ın kurallarının istediği kadar korumak zorundalar.</p>
+
+        <h3>Senin seçimlerin</h3>
+        <ul>
+          <li><strong>Takip.</strong> İlk reklam yüklenmeden önce iOS bir kez, oyunun seni başka şirketlerin uygulama ve sitelerinde takip edip edemeyeceğini sorar. Cihazında takip istekleri kapalıysa iOS sormaz ve bunu hayır sayar. “Uygulama Beni Takip Etmesin” (“Ask App Not to Track”) dersen cihazının reklam tanımlayıcısı paylaşılmaz, oyun da aynı şekilde çalışır. Google ve ortakları reklam seçerken yine yalnızca bizim uygulamalarımıza özel bir tanımlayıcıyı, bu uygulamalarda yaptıklarını ve yaklaşık konumunu kullanabilir. Cevabını iOS'ta Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin.</li>
+          <li><strong>Avrupa.</strong> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de önce Google'ın izin penceresi çıkar. Sen cevap vermeden reklam yüklenmez. Pencere, verilerini hangi şirketlerin kullanabileceğini de gösterir. İzin vermezsen takip sorusu çıkmaz ve reklamlar kişiselleştirilmez; Google yine de reklamı iletmek ve sahtekârlığı önlemek için IP adresin gibi bazı verileri kullanır. Cevabın yalnızca bu ülkelerdeyken geçerlidir. Değiştirmek için oyunda Settings'i aç ve “Privacy Choices” düğmesine dokun.</li>
+          <li><strong>Silme.</strong> Oyunu silersen cihazında sakladığı her şey silinir, Google da oyundan artık veri toplayamaz. Bize yazdıysan, istersen e-postalarını da sileriz. Google elindeki verileri kendi belirlediği süre boyunca saklar: <a href="https://policies.google.com/technologies/retention?hl=tr">Google'ın açıklaması</a>.</li>
+        </ul>
+
+        <h3>Çocuklar</h3>
+        <p>Runaway Wagon genel kitle içindir, çocuklara yönelik değildir. Google'dan yetişkinler için derecelendirilmiş reklamları göstermemesini isteriz.</p>
+
+        <p>Bu politika değişirse bu sayfayı ve tarihini güncelleriz. Gizlilikle ilgili soruların için Destek bölümündeki adrese yaz.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Kursat Coskun</footer>
+</div>
+
+<script>
+(function (root) {
+  var buttons = document.querySelectorAll('[data-set]');
+  function show(lang) {
+    root.lang = lang;
+    root.dataset.lang = lang;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === lang)); });
+  }
+  show(root.dataset.lang);
+  buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.set); }); });
+
+  document.querySelectorAll('.copy').forEach(function (b) {
+    var label = b.textContent;
+    b.addEventListener('click', function () {
+      var mail = b.parentNode.querySelector('a');
+      function done() { b.textContent = b.dataset.done; setTimeout(function () { b.textContent = label; }, 1500); }
+      function select() { var r = document.createRange(), s = getSelection(); r.selectNodeContents(mail); s.removeAllRanges(); s.addRange(r); }
+      if (navigator.clipboard) navigator.clipboard.writeText(mail.textContent).then(done, select);
+      else select();
+    });
+  });
+})(document.documentElement);
+</script>
+</body>
+</html>
